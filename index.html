@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Runner Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hud">
+        SCORE: <span id="score">0</span> | LIVES: <span id="lives">3</span>
+    </div>
+
+    <div id="game-container">
+        <canvas id="game-canvas" width="900" height="500"></canvas>
+        <div id="overlay" class="hidden">
+            <h1 id="game-over-text">GAME OVER</h1>
+            <button id="restart-btn">RESTART GAME</button>
+            <p>Or press ENTER</p>
+        </div>
+    </div>
+
+    <div class="controls-hint">
+        SPACE: Jump | A-D: Move
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
